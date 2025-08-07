@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pet</title>
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <link href="https://cdn.jsdelivr.net/npm/daisyui@5" rel="stylesheet" type="text/css" />
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <script src="https://kit.fontawesome.com/3e9939d3ee.js" crossorigin="anonymous"></script>
+</head>
+
+<body>
+    <header>
+        <div class="navbar bg-base-100 shadow-sm flex justify-evenly mt-5 bg-[#FFFAF3]">
+            <div class="">
+                <a class="btn btn-ghost text-3xl"><i class="fa-solid fa-cat"></i> </a>
+            </div>
+
+            <div>
+                <input type="text" placeholder="Search"
+                    class="input input-bordered sm:max-w-xl md:min-w-xl lg:min-w-xl rounded-full" />
+            </div>
+
+            <div class="flex items-center gap-6">
+                <div class="btn rounded-full text-white bg-[#88B392]">Shop Now</div>
+
+                <div class="text-2xl">
+                    <i class="fa-solid fa-cart-shopping"></i>
+                </div>
+            </div>
+
+        </div>
+        <div class="mt-2 bg-[#88B392]">
+            <div class="navbar justify-center">
+                <div class="navbar-center hidden lg:flex">
+                    <ul class="menu menu-horizontal px-1 flex items-center sm:gap-2 md:gap-26 lg:gap-36">
+                        <!-- <div class="flex items-stretch gap-16"> -->
+                        <li>
+                            <details>
+                                <summary class="text-white lg:text-2xl">Dogs</summary>
+                                <ul class="p-2">
+                                    <li><a>Submenu 1</a></li>
+                                    <li><a>Submenu 2</a></li>
+                                </ul>
+                            </details>
+                        </li>
+
+                        <li>
+                            <details>
+                                <summary class="text-white lg:text-2xl">Cats</summary>
+                                <ul class="p-2">
+                                    <li><a>Submenu 1</a></li>
+                                    <li><a>Submenu 2</a></li>
+                                </ul>
+                            </details>
+                        </li>
+
+                        <li>
+                            <details>
+                                <summary class="text-white lg:text-2xl">Small Animals</summary>
+                                <ul class="p-2">
+                                    <li><a>Submenu 1</a></li>
+                                    <li><a>Submenu 2</a></li>
+                                </ul>
+                            </details>
+                        </li>
+
+                        <li>
+                            <details>
+                                <summary class="text-white lg:text-2xl">Birds</summary>
+                                <ul class="p-2">
+                                    <li><a>Submenu 1</a></li>
+                                    <li><a>Submenu 2</a></li>
+                                </ul>
+                            </details>
+                        </li>
+
+                        <li>
+                            <details>
+                                <summary class="text-white lg:text-2xl">Fishes</summary>
+                                <ul class="p-2">
+                                    <li><a>Submenu 1</a></li>
+                                    <li><a>Submenu 2</a></li>
+                                </ul>
+                            </details>
+                        </li>
+                        <!-- </div> -->
+
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <div
+            class="bg-[url('/images/img-bg.png')] sm:h-auto lg:h-auto bg-cover w-auto bg-center bg-no-repeat rounded-b-3xl">
+            <div class="flex flex-col items-start justify-items-center  text-center">
+                <h1 class="lg:text-7xl md:text-3xl  md:m-7 lg:m-14">CLIMB UP & COSY UP! <i
+                        class="fa-solid fa-heart"></i> </h1>
+                <h2 class="lg:text-5xl md:text-2xl  md:m-4 lg:mx-14 lg:my-10">Explore Our New Cat Trees</h2>
+                <button
+                    class="btn text-white rounded-md md:px-8 md:py-4  lg:px-14 lg:py-7 bg-orange-500 border-none text-2xl md:m-7 lg:m-14">Explore
+                    More</button>
+            </div>
+        </div>
+
+        <div class="text-[#5E5E5E] lg:mx-22 md:mx-10 lg:my-14 md:my-7 ">
+            <p class="lg:text-3xl md:text-2xl">How Can We Help Your Pet Today?</p>
+            <p class="lg:text-2xl md:text-xl lg:my-6 md:my-2">We’re here with care that feels like family</p>
+        </div>
+
+        <div class="grid lg:grid-cols-4 md:grid-cols-3 sm:grid-cols-2 gap-6 lg:mx-16 md:mx-10 sm:mx-5 mb-10 p-7">
+            <div class="card bg-base-100 w-96 shadow-sm">
+                <figure class="px-10 pt-10">
+                    <img src="/images/card-1.png" alt="Shoes" class="rounded-xl" />
+                </figure>
+                <div class="card-body items-start text-left">
+                    <h2 class="card-title text-2xl">Adoption</h2>
+                    <p class="text-lg">100+ babies waiting for you</p>
+                    <div class="card-actions">
+                        <button class="btn btn-primary mt-2"><i class="fa-solid fa-arrow-right"></i></button>
+                    </div>
+                </div>
+            </div>
+            <div class="card bg-base-100 w-96 shadow-sm">
+                <figure class="px-10 pt-10">
+                    <img src="/images/card-2.png" alt="Shoes" class="rounded-xl" />
+                </figure>
+                <div class="card-body items-start text-left">
+                    <h2 class="card-title text-2xl">Shop</h2>
+                    <p class="text-lg">lets do shoppinf for your baby</p>
+                    <div class="card-actions">
+                        <button class="btn btn-primary mt-2"><i class="fa-solid fa-arrow-right"></i></button>
+                    </div>
+                </div>
+            </div>
+            <div class="card bg-base-100 w-96 shadow-sm">
+                <figure class="px-10 pt-10">
+                    <img src="/images/card-3.png" alt="Shoes" class="rounded-xl" />
+                </figure>
+                <div class="card-body items-start text-left">
+                    <h2 class="card-title text-2xl">Healthcare</h2>
+                    <p class="text-lg">Find vet and healthcare service</p>
+                    <div class="card-actions">
+                        <button class="btn btn-primary mt-2"><i class="fa-solid fa-arrow-right"></i></button>
+                    </div>
+                </div>
+            </div>
+            <div class="card bg-base-100 w-96 shadow-sm">
+                <figure class="px-10 pt-10">
+                    <img src="/images/card-4.png" alt="Shoes" class="rounded-xl" />
+                </figure>
+                <div class="card-body items-start text-left">
+                    <h2 class="card-title text-2xl">Grooming</h2>
+                    <p class="text-lg">Find best groomer nearby</p>
+                    <div class="card-actions">
+                        <button class="btn btn-primary mt-2"><i class="fa-solid fa-arrow-right"></i></button>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="text-[#5E5E5E] lg:mx-22 md:mx-10 lg:my-14 md:my-7 ">
+            <p class="lg:text-3xl md:text-2xl">Welcome to biggest pet mall</p>
+            <p class="lg:text-2xl md:text-xl lg:my-6 md:my-2">Quick add-to-carts your pet will love!</p>
+        </div>
+
+        <div class="grid lg:grid-cols-6 md:grid-cols-4 sm:grid-cols-2 gap-1 mb-5 lg:mx-12 md:mx-8 sm:mx-5">
+            <div class="card bg-base-100 w-72 shadow-sm">
+                <figure>
+                    <img src="/images/mall-1.png" alt="Shoes" />
+                </figure>
+                <div class="card-body items-center">
+                    <h2 class="card-title">Wellness</h2>
+                </div>
+            </div>
+            <div class="card bg-base-100 w-72 shadow-sm">
+                <figure>
+                    <img src="/images/mall-2.png" alt="Shoes" />
+                </figure>
+                <div class="card-body items-center">
+                    <h2 class="card-title">Cat Food</h2>
+                </div>
+            </div>
+            <div class="card bg-base-100 w-72 shadow-sm">
+                <figure>
+                    <img src="/images/mall-3.png" alt="Shoes" />
+                </figure>
+                <div class="card-body items-center">
+                    <h2 class="card-title">Cat Food</h2>
+                </div>
+            </div>
+            <div class="card bg-base-100 w-72 shadow-sm">
+                <figure>
+                    <img src="/images/mall-4.png" alt="Shoes" />
+                </figure>
+                <div class="card-body items-center">
+                    <h2 class="card-title">Treats</h2>
+                </div>
+            </div>
+            <div class="card bg-base-100 w-72 shadow-sm">
+                <figure>
+                    <img src="/images/mall-5.png" alt="Shoes" />
+                </figure>
+                <div class="card-body items-center">
+                    <h2 class="card-title">Toys</h2>
+                </div>
+            </div>
+            <div class="card bg-base-100 w-72 shadow-sm">
+                <figure>
+                    <img src="/images/mall-6.png" alt="Shoes" />
+                </figure>
+                <div class="card-body items-center">
+                    <h2 class="card-title">Litter & Supplies</h2>
+                </div>
+            </div>
+        </div>
+    </main>
+</body>
+
+</html>
